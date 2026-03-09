@@ -1,2 +1,2 @@
 # Nasone_v01
-Progetto Nasone
+Progetto Nasone Simone e Davit 
